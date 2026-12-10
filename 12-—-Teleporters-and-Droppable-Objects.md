@@ -1,0 +1,4 @@
+- Teleporter meshes.
+- Entry and destination placement.
+- Droppable objects.
+- Testing interactions.
