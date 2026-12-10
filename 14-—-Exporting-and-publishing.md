@@ -1,0 +1,2 @@
+- Preparing the AssetBundle.
+- Naming and hierarchy structure.
