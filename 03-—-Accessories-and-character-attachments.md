@@ -1,0 +1,5 @@
+- Hats, masks, glasses, halos, clothing.
+- Choosing the right bone.
+- Positioning and rotation.
+- Bone orientation.
+- Scale differences between character models.
