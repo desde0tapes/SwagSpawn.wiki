@@ -11,7 +11,7 @@ Welcome to the official creator guide for **SwagSpawn**. Select a chapter below 
 * **[[03 — Accessories and character attachments]]** — Hats, masks, glasses, bone orientation, and character scale differences.
 * **[[04 — Floating companions]]** — Companion models, follow behavior, Position Lag, and orbital effects.
 * **[[05 — Particle and boost effects]]** — Particle Systems, looping effects, and static/dynamic activation.
-* **[[06 — Environment and camera effects]]** — World-space weather/fog, lighting assets, and MainCamera 3D overlays.
+* **[[06 — Environment and camera effects]]** — World-space weather/fog, assets, and MainCamera 3D overlays.
 * **[[07 — Custom weapons and guns]]** — Hand placement, aiming compatibility, muzzle flashes, and projectile visuals.
 * **[[08 — Attacks and hitboxes]]** — Visual attacks, `PlayerHitbox` setup via SwagSpawnStation, and enemy/object interaction.
 * **[[09 — World objects and ObjectSpawner]]** — Environmental props, colliders, spatial audio, and location-based placement.
