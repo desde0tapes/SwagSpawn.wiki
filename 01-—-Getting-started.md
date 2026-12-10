@@ -1,0 +1,5 @@
+- Unity project requirements.
+- Provided puppet rig template.
+- Folder organization.
+- Importing models, textures, animations, and materials.
+- Preparing an asset for export.
