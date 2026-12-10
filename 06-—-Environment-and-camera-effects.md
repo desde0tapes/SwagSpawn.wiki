@@ -1,0 +1,5 @@
+- World-space effects.
+- Weather and fog.
+- Lighting-related assets.
+- Camera-space objects.
+- MainCamera behavior and 3D overlays.
