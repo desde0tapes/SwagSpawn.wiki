@@ -1,0 +1,4 @@
+- Creating a trigger volume.
+- Setting up the lighting zone.
+- Trigger placement.
+- SwagSpawnStation compatibility.
