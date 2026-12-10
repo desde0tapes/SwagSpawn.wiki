@@ -1,0 +1,6 @@
+- What SwagSpawn is.
+- What an AssetBundle is in this workflow.
+- The invisible puppet rig and how it attaches to the player.
+- How the plugin loads, attaches, and activates assets.
+- Difference between SwagSpawn and SwagSpawnStation.
+- What you can create without writing scripts.
