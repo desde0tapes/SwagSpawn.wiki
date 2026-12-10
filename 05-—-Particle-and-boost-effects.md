@@ -1,0 +1,5 @@
+- Unity Particle Systems.
+- Trails and particle combinations.
+- Looping effects.
+- Fire, smoke, lightning, water, and charging effects.
+- Static and dynamic activation.
