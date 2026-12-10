@@ -1,0 +1,4 @@
+- Locate the footl and footr empty bones.
+- Attach trail renderers to those transforms.
+- Set trail width, color, lifetime, and material.
+- Export and test on different characters.
