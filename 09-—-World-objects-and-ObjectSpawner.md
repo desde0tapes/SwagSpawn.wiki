@@ -1,0 +1,5 @@
+- Creating props and environmental objects.
+- Colliders.
+- Spatial audio.
+- Positioning and placement.
+- Location-based assets.
