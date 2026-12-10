@@ -1,0 +1,5 @@
+- Creating a companion model.
+- Attaching it to the puppet rig.
+- Position and follow behavior.
+- Position Lag.
+- Creating floating and orbit-like visual effects.
