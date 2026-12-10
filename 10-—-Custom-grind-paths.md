@@ -1,0 +1,4 @@
+- Preparing the rail model.
+- GrindPath script requirements.
+- Path orientation and collision.
+- Testing the grind.
